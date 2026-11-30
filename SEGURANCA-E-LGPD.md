@@ -67,7 +67,7 @@ Cabeçalhos HTTP observados em produção em 30/11/2026 (`curl -I`, curl 8.13.0)
 
 ## 4. Inventário de dados pessoais e registro das operações (modelo simplificado, pequeno porte)
 
-**Dados do serviço (30/11/2026):** serviços oferecidos: computador (limpeza, otimização, formatação, remoção de vírus) e backup. Não atende Wi-Fi/roteador, impressora, celular nem Smart TV. Preços "a partir de": visita e diagnóstico R$ 50; limpeza R$ 50; limpeza e otimização R$ 70; formatação R$ 100; formatação com backup R$ 150. **Formas de pagamento:** Pix, cartão de débito e cartão de crédito. **Área de atendimento:** somente o Condomínio Entre Lagos (Itapoã – DF). **CNPJ:** não possui. **Canal de privacidade:** WhatsApp (61) 99314-1508 e e-mail israeldepadua34@gmail.com. **Instagram:** @siqueira.israel.
+**Dados do serviço (30/11/2026):** serviços oferecidos: computador (limpeza, otimização, formatação, remoção de vírus) e backup. Não atende Wi-Fi/roteador, impressora, celular nem Smart TV. Preços fixos (desde 30/11/2026; antes eram "a partir de"): visita e diagnóstico R$ 50; limpeza R$ 50; limpeza e otimização R$ 70; formatação R$ 100; formatação com backup R$ 150. **Formas de pagamento:** Pix, cartão de débito e cartão de crédito. **Área de atendimento:** somente o Condomínio Entre Lagos (Itapoã – DF). **CNPJ:** não possui. **Canal de privacidade:** WhatsApp (61) 99314-1508 e e-mail israeldepadua34@gmail.com. **Instagram:** @siqueira.israel.
 
 | # | Operação | Dados | Titulares | Finalidade | Base legal | Onde ficam | Compartilhamento | Retenção |
 |---|---|---|---|---|---|---|---|---|
