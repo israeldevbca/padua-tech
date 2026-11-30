@@ -1,0 +1,24 @@
+# Dependências e ambientes
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Capturas de tela dos testes (não vão para o repositório)
+capturas/
+*.png
+!favicon.png
+
+# Relatório HTML/MD bruto do ZAP e arquivos temporários
+zap.yaml
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configurações locais de editor/ferramentas
+.vscode/
+.idea/
+.claude/

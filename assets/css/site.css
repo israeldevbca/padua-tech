@@ -1,0 +1,78 @@
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/space-grotesk-latin-700-normal.woff2') format('woff2')}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F6F7F9}
+a{color:#1D4ED8}a:hover{color:#1E3A8A}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
+a:focus-visible{outline:3px solid #F59E0B;outline-offset:3px}
+.s1{font-family: Inter, system-ui, sans-serif; color: #0F172A; background: #F6F7F9; min-height: 100vh}
+.s2{background: #FFFFFF; border-bottom: 1px solid #E2E8F0}
+.s3{max-width: 1120px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px}
+.s4{display: flex; align-items: center; gap: 10px}
+.s5{width: 36px; height: 36px; border-radius: 10px; background: #1D4ED8; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px}
+.s6{font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px}
+.s7{display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px; font-weight: 500}
+.s8{color: #334155; text-decoration: none}
+.s9{background: #15803D; color: #FFFFFF; text-decoration: none; padding: 12px 18px; border-radius: 10px; font-weight: 600}
+.s10{background: #FFFFFF}
+.s11{max-width: 1120px; margin: 0 auto; padding: 80px 24px 88px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center}
+.s12{flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px}
+.s13{align-self: flex-start; background: #EFF6FF; color: #1E40AF; font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 999px}
+.s14{margin: 0; font-size: 52px; line-height: 1.08; letter-spacing: -0.02em}
+.s15{margin: 0; font-size: 19px; line-height: 1.6; color: #475569; max-width: 600px}
+.s16{display: flex; flex-wrap: wrap; gap: 12px}
+.s17{display: inline-flex; align-items: center; gap: 10px; background: #15803D; color: #FFFFFF; text-decoration: none; padding: 16px 24px; border-radius: 12px; font-weight: 600; font-size: 17px}
+.s18{display: inline-flex; align-items: center; background: #FFFFFF; color: #0F172A; text-decoration: none; padding: 16px 24px; border-radius: 12px; font-weight: 600; font-size: 17px; border: 1px solid #CBD5E1}
+.s19{display: flex; flex-wrap: wrap; gap: 20px; font-size: 15px; color: #334155; font-weight: 500}
+.s21{max-width: 1120px; margin: 0 auto; padding: 88px 24px}
+.s22{margin: 0 0 12px; font-size: 38px; letter-spacing: -0.01em}
+.s23{margin: 0 0 40px; font-size: 18px; color: #475569}
+.s24{display: flex; flex-wrap: wrap; gap: 20px}
+.s25{flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 12px}
+.s26{width: 48px; height: 48px; border-radius: 12px; background: #EFF6FF; color: #1D4ED8; display: flex; align-items: center; justify-content: center}
+.s27{margin: 0; font-size: 21px}
+.s28{margin: 0; font-size: 16px; line-height: 1.55; color: #475569}
+.s29{background: #0F172A; color: #F8FAFC}
+.s30{margin: 0 0 40px; font-size: 38px}
+.s31{display: flex; flex-wrap: wrap; gap: 32px}
+.s32{flex: 1 1 280px; display: flex; flex-direction: column; gap: 10px}
+.s33{font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #93C5FD}
+.s34{margin: 0; font-size: 22px}
+.s35{margin: 0; font-size: 16px; line-height: 1.6; color: #CBD5E1}
+.s36{margin: 0 0 12px; font-size: 38px}
+.s37{background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; overflow: hidden}
+.s38{display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 22px 28px; border-bottom: 1px solid #E2E8F0; font-size: 17px}
+.s39{font-weight: 500}
+.s40{font-weight: 600; color: #0F172A}
+.s41{max-width: 1120px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center}
+.s43{flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px}
+.s44{margin: 0; font-size: 38px}
+.s45{margin: 0; font-size: 18px; line-height: 1.65; color: #334155}
+.s46{margin: 0 0 32px; font-size: 38px}
+.s47{display: flex; flex-direction: column; gap: 16px}
+.s48{background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px 28px}
+.s49{margin: 0 0 8px; font-size: 19px}
+.s50{margin: 0; font-size: 16px; line-height: 1.6; color: #475569}
+.s51{padding: 0 24px 88px}
+.s52{max-width: 1072px; margin: 0 auto; background: #1D4ED8; color: #FFFFFF; border-radius: 24px; padding: 56px 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px}
+.s53{flex: 1 1 420px}
+.s54{margin: 0 0 8px; font-size: 34px}
+.s55{margin: 0; font-size: 18px; color: #DBEAFE}
+.s56{background: #FFFFFF; color: #0F172A; text-decoration: none; padding: 16px 28px; border-radius: 12px; font-weight: 600; font-size: 17px}
+.s57{border-top: 1px solid #E2E8F0; background: #FFFFFF}
+.s58{max-width: 1120px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #475569}
+
+.pp{max-width:760px;margin:0 auto;padding:56px 24px 80px;font-family:Inter,system-ui,sans-serif;color:#0F172A;line-height:1.7;font-size:17px}
+.pp h1{font-size:40px;line-height:1.15;margin:0 0 8px}
+.pp h2{font-size:24px;margin:40px 0 8px}
+.pp .meta{color:#475569;margin:0 0 24px}
+.pp ul{padding-left:22px}
+.pp li{margin:6px 0}
+.pp .back{display:inline-block;margin-bottom:32px;font-weight:600}
+.pp table{width:100%;border-collapse:collapse;font-size:15px}
+.pp th,.pp td{border:1px solid #E2E8F0;padding:10px;text-align:left;vertical-align:top}
+.pp th{background:#F1F5F9}
+.tbl{overflow-x:auto}
+@media (max-width:600px){h1{font-size:36px!important}h2{font-size:30px!important}.pp h1{font-size:32px!important}}
