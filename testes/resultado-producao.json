@@ -1,0 +1,239 @@
+{
+ "data": "2026-11-30T17:22:41",
+ "base_url": "https://israeldevbca.github.io/padua-tech/",
+ "ferramentas": {
+  "playwright_python": "1.65.2",
+  "chrome": "157.0.8103.81"
+ },
+ "paginas": {
+  "index.html 1280px": {
+   "status": 200,
+   "total_requisicoes": 7,
+   "requisicoes_externas": [],
+   "requisicoes_com_falha": [],
+   "respostas_erro": [],
+   "console": [],
+   "cookies": [],
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "fontes": [
+    "Inter 400 loaded",
+    "Inter 500 loaded",
+    "Inter 600 loaded",
+    "Space Grotesk 700 loaded"
+   ],
+   "ancoras_quebradas": [],
+   "links_externos": [
+    [
+     "https://wa.me/5561993141508",
+     "noopener noreferrer"
+    ],
+    [
+     "https://wa.me/5561993141508",
+     "noopener noreferrer"
+    ],
+    [
+     "https://wa.me/5561993141508",
+     "noopener noreferrer"
+    ]
+   ],
+   "links_internos": [
+    [
+     "https://israeldevbca.github.io/padua-tech/privacidade.html",
+     200
+    ]
+   ],
+   "links_whatsapp": [
+    "https://wa.me/5561993141508"
+   ],
+   "imagens": [],
+   "rolagem_horizontal": false,
+   "placeholder_no_texto": false,
+   "criterios": {
+    "status 200": true,
+    "0 requisições externas": true,
+    "0 cookies": true,
+    "0 localStorage/sessionStorage": true,
+    "0 mensagens no console": true,
+    "0 requisições com falha": true,
+    "0 âncoras quebradas": true,
+    "links internos 200": true,
+    "links externos com noopener noreferrer": true,
+    "WhatsApp com número real": true,
+    "imagens carregadas": true,
+    "sem rolagem horizontal": true,
+    "sem placeholder": true
+   }
+  },
+  "index.html 390px": {
+   "status": 200,
+   "total_requisicoes": 7,
+   "requisicoes_externas": [],
+   "requisicoes_com_falha": [],
+   "respostas_erro": [],
+   "console": [],
+   "cookies": [],
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "fontes": [
+    "Inter 400 loaded",
+    "Inter 500 loaded",
+    "Inter 600 loaded",
+    "Space Grotesk 700 loaded"
+   ],
+   "ancoras_quebradas": [],
+   "links_externos": [
+    [
+     "https://wa.me/5561993141508",
+     "noopener noreferrer"
+    ],
+    [
+     "https://wa.me/5561993141508",
+     "noopener noreferrer"
+    ],
+    [
+     "https://wa.me/5561993141508",
+     "noopener noreferrer"
+    ]
+   ],
+   "links_internos": [
+    [
+     "https://israeldevbca.github.io/padua-tech/privacidade.html",
+     200
+    ]
+   ],
+   "links_whatsapp": [
+    "https://wa.me/5561993141508"
+   ],
+   "imagens": [],
+   "rolagem_horizontal": false,
+   "placeholder_no_texto": false,
+   "criterios": {
+    "status 200": true,
+    "0 requisições externas": true,
+    "0 cookies": true,
+    "0 localStorage/sessionStorage": true,
+    "0 mensagens no console": true,
+    "0 requisições com falha": true,
+    "0 âncoras quebradas": true,
+    "links internos 200": true,
+    "links externos com noopener noreferrer": true,
+    "WhatsApp com número real": true,
+    "imagens carregadas": true,
+    "sem rolagem horizontal": true,
+    "sem placeholder": true
+   }
+  },
+  "privacidade.html 1280px": {
+   "status": 200,
+   "total_requisicoes": 6,
+   "requisicoes_externas": [],
+   "requisicoes_com_falha": [],
+   "respostas_erro": [],
+   "console": [],
+   "cookies": [],
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "fontes": [
+    "Inter 400 loaded",
+    "Inter 500 unloaded",
+    "Inter 600 loaded",
+    "Space Grotesk 700 loaded"
+   ],
+   "ancoras_quebradas": [],
+   "links_externos": [
+    [
+     "https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement",
+     "noopener noreferrer"
+    ]
+   ],
+   "links_internos": [
+    [
+     "https://israeldevbca.github.io/padua-tech/index.html",
+     200
+    ]
+   ],
+   "links_whatsapp": [],
+   "imagens": [],
+   "rolagem_horizontal": false,
+   "placeholder_no_texto": false,
+   "criterios": {
+    "status 200": true,
+    "0 requisições externas": true,
+    "0 cookies": true,
+    "0 localStorage/sessionStorage": true,
+    "0 mensagens no console": true,
+    "0 requisições com falha": true,
+    "0 âncoras quebradas": true,
+    "links internos 200": true,
+    "links externos com noopener noreferrer": true,
+    "WhatsApp com número real": true,
+    "imagens carregadas": true,
+    "sem rolagem horizontal": true,
+    "sem placeholder": true
+   }
+  },
+  "privacidade.html 390px": {
+   "status": 200,
+   "total_requisicoes": 6,
+   "requisicoes_externas": [],
+   "requisicoes_com_falha": [],
+   "respostas_erro": [],
+   "console": [],
+   "cookies": [],
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "fontes": [
+    "Inter 400 loaded",
+    "Inter 500 unloaded",
+    "Inter 600 loaded",
+    "Space Grotesk 700 loaded"
+   ],
+   "ancoras_quebradas": [],
+   "links_externos": [
+    [
+     "https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement",
+     "noopener noreferrer"
+    ]
+   ],
+   "links_internos": [
+    [
+     "https://israeldevbca.github.io/padua-tech/index.html",
+     200
+    ]
+   ],
+   "links_whatsapp": [],
+   "imagens": [],
+   "rolagem_horizontal": false,
+   "placeholder_no_texto": false,
+   "criterios": {
+    "status 200": true,
+    "0 requisições externas": true,
+    "0 cookies": true,
+    "0 localStorage/sessionStorage": true,
+    "0 mensagens no console": true,
+    "0 requisições com falha": true,
+    "0 âncoras quebradas": true,
+    "links internos 200": true,
+    "links externos com noopener noreferrer": true,
+    "WhatsApp com número real": true,
+    "imagens carregadas": true,
+    "sem rolagem horizontal": true,
+    "sem placeholder": true
+   }
+  }
+ },
+ "falhas": [],
+ "teste_negativo_csp": {
+  "script_injetado_executou": false,
+  "violacoes_no_console": [
+   "Executing inline script violates the following Content Security Policy directive 'default-src 'none''. Either the 'unsafe-inline' keyword, a hash ('sha256-nD7XTQqDqMkBmzP0zvWda0d/R+BwR4XjeEjtUn1Y5pk='), or a nonce ('nonce-...') is required to enable inline execution. Note also that 'script-src' was not explicitly set, so 'default-src' is used as a fallback. The action has been blocked.",
+   "Loading the image 'https://exemplo-externo.invalid/x.png' violates the following Content Security Policy directive: \"img-src 'self'\". The action has been blocked."
+  ],
+  "externas_bloqueadas_pela_csp": [
+   "https://exemplo-externo.invalid/x.png"
+  ],
+  "requisicoes_externas_feitas": []
+ },
+ "aprovado": true
+}
